@@ -912,10 +912,6 @@ LOG_LEVEL=INFO  # DEBUG, INFO, WARNING, ERROR, CRITICAL
 - **Anomaly Classification**: Categorize anomaly types
 - **Causal Inference**: Advanced root cause determination
 
-## 📄 License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
-
 ## 🤝 Contributing
 
 Contributions are welcome! Please follow these steps:
